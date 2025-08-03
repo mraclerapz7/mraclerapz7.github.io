@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portofolio - Rafka Riandy</title>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: #111;
+      font-family: 'Didact Gothic', sans-serif;
+      font-size: 12pt;
+      color: #FFF;
+    }
+
+    h1, h2, h3, h4, h5 {
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    #header-wrapper {
+      background: url('images/header-bg.jpg') center/cover no-repeat;
+      padding: 7em 0;
+      text-align: center;
+    }
+
+    #logo h1 {
+      font-size: 3.3em;
+      color: #09f5f9;
+    }
+
+    #menu ul {
+      padding: 0;
+      margin: 6em 0 0;
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    #menu ul li a {
+      color: #fff;
+      text-decoration: none;
+      text-transform: uppercase;
+      font-size: 0.9em;
+      border: 2px solid transparent;
+      padding: 1em;
+      border-radius: 5px;
+    }
+
+    #menu ul li.active a,
+    #menu ul li a:hover {
+      border-color: #fff;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 1em;
+      padding: 1em 2em;
+      border: 2px solid #fff;
+      border-radius: 6px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    #tentang {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 250px;
+      text-align: center;
+    }
+
+    #tentang h2 {
+      font-size: 3.2em;
+      margin-bottom: 0.3em;
+      margin-top: 2em;
+      color: #fff;
+    }
+
+    #tentang .byline {
+      font-size: 1.2em;
+      margin-bottom: 0.3em;
+      color: #aaa;
+    }
+
+    #three-column {
+      text-align: center;
+      padding: 4em 0;
+      background: #1a1a1a;
+    }
+
+    #three-column .title h2 {
+      font-size: 2em;
+      margin-bottom: 0.5em;
+    }
+
+    .box {
+      display: inline-block;
+      width: 30%;
+      margin: 1%;
+      vertical-align: top;
+      background: #222;
+      padding: 1em;
+      border-radius: 10px;
+    }
+
+    .box h3 {
+      margin-top: 0.5em;
+      font-size: 1.2em;
+      color: #09f5f9;
+    }
+
+    #keahlian {
+      background: #111; /* Tetap gelap */
+      padding: 7em 0;
+      text-align: center;
+      margin-bottom: 3em;
+      color: #fff;
+      padding-bottom: 4em;
+    }
+
+    #keahlian .box-keahlian {
+      background-color: #111; /* Kotak terang */
+      color: #fff;
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 3.1em;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+    }
+
+    #keahlian .box-keahlian p {
+      margin-bottom: 1em;
+      line-height: 1.6em;
+    }
+
+    #copyright {
+      padding: 2em 0;
+      text-align: center;
+      font-size: 0.9em;
+      color: rgba(255, 255, 255, 0.3);
+    }
+
+    #copyright a {
+      color: rgba(255, 255, 255, 0.6);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div id="header-wrapper">
+    <div class="container" id="header">
+      <div id="logo">
+        <h1>PORTOFOLIO</h1>
+      </div>
+      <div id="menu">
+        <ul>
+          <li class="active"><a href="#">Beranda</a></li>
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#pendidikan">Pendidikan</a></li>
+          <li><a href="#keahlian">Keahlian</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </div>
+
+      <!-- Tentang -->
+      <div id="tentang">
+        <h2>Rafka Riandy</h2>
+        <div class="byline">Pelajar</div>
+        <a href="tentang.html" class="button" target="_blank">Lihat Profil</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pendidikan -->
+  <div id="pendidikan" class="container">
+    <div id="three-column">
+      <div class="title">
+        <h2>Riwayat Pendidikan</h2>
+        <div class="byline">Saya saat ini bersekolah di SMK Wikrama Bogor</div>
+      </div>
+      <div class="box">
+        <h3>SD Negeri Ciawi 01</h3>
+        <p>Jl. Nasional 11 No.487, Kec. Ciawi, Kab. Bogor, Jawa Barat</p>
+        <a href="https://www.instagram.com/sdn_ciawi01bogor" class="button" target="_blank">Selengkapnya</a>
+      </div>
+      <div class="box">
+        <h3>SMP Negeri 1 Ciawi</h3>
+        <p>Jl. Veteran III, Desa Banjarsari, Kec. Ciawi, Kab. Bogor, Jawa Barat</p>
+        <a href="https://www.instagram.com/smpn1ciawi_bogor" class="button" target="_blank">Selengkapnya</a>
+      </div>
+      <div class="box">
+        <h3>SMK Wikrama Bogor</h3>
+        <p>Jl. Raya Wangun,Kec. Bogor Timur, Kota Bogor, Jawa Barat</B></p>
+        <a href="https://smkwikrama.sch.id" class="button" target="_blank">Selengkapnya</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Keahlian -->
+  <div id="keahlian">
+    <div class="title">
+      <h2>Keahlian yang Dimiliki</h2>
+    </div>
+    <div class="box-keahlian">
+      <p>Saya baru mempelajari beberapa bahasa pemrograman, seperti:</p>
+      <p>- HTML<br>- CSS</p>
+      <a href="keahlian.html" class="button" target="_blank">Selengkapnya</a>
+    </div>
+  </div>
+
+  <!-- Kontak -->
+  <div id="kontak" class="container" style="padding: 6em 0; text-align: center;">
+    <div class="title">
+      <h2>Kontak</h2>
+      <p>Hubungi saya melalui email: <a href="mailto:rafka7335@gmail.com" style="color:#09f5f9;">rafka7335@gmail.com</a></p>
+      <p>Atau hubungi saya melalui email: <a href="mailto:rafkariandy@gmail.com" style="color:#09f5f9;">rafkariandy@smkwikrama.sch.id</a></p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div id="copyright">
+    <p>&copy; Rafka Riandy. Hak cipta dilindungi. | Desain oleh <a href="http://templated.co" rel="nofollow">Templated</a></p>
+  </div>
+
+</body>
+</html>
+
